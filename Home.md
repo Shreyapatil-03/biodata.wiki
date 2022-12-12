@@ -3,4 +3,6 @@ Welcome to the biodata wiki!
 # Place : Hubli
 # Hobbies : Reading novels, painting, photography
 
-![picture](https://user-images.githubusercontent.com/120356312/207058301-334848bf-04c8-4577-b541-b98581d2b0ba.jpg)
+<img src="https://camo.githubusercontent.com/![picture](https://user-images.githubusercontent.com/120356312/207079795-c97300ed-ff35-476a-9e9b-2fe8ae76947a.jpg)" width="100" height="150">
+
+
